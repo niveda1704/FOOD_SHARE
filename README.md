@@ -1,11 +1,11 @@
 # FoodShare+ – Smart Excess Food Donation & Redistribution Platform
 
-## 🌍 Problem Statement
+##  Problem Statement
 Large quantities of freshly prepared food from homes, restaurants, and events go to waste daily due to the absence of fast, local, and time-sensitive coordination with NGOs or people in need. Existing systems often lack urgency awareness, trust signals, and ease of use.
 
 **FoodShare+** addresses this by enabling real-time food sharing with clear urgency, feedback, and transparency.
 
-## 🚀 Features (Updated)
+## Features (Updated)
 - **Instant Food Posting:** Share food availability in under 1 minute.
 - **Smart Ownership:** Posts you create are saved to your device, allowing you to manage them.
 - **Real-time Listings:** Live feed of available food sorted by urgency and time.
@@ -19,17 +19,17 @@ Large quantities of freshly prepared food from homes, restaurants, and events go
 ## 📱 Posting Flow
 1. **Entry:** Click "Share Food" from the Home or Navbar.
 2. **Details:** Fill in Food Type, Quantity, Location, Time, and Urgency.
-3. **Safety:** Confirm food is safe for consumption (Mandatory).
+3. **Safety:** Confirm food is safe for consumption .
 4. **Submit:** Instant validation and upload to the live feed.
 5. **Feedback:** Success confirmation and redirect to listings.
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Frontend:** React (Vite), Tailwind CSS, Framer Motion
 - **Icons:** Lucide React
 - **Backend:** Firebase Firestore (Real-time NoSQL Database)
 - **Deployment:** Vercel (Frontend), Firebase (Backend/Storage)
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 1. **Clone the repository:**
    ```bash
@@ -55,7 +55,7 @@ Large quantities of freshly prepared food from homes, restaurants, and events go
    npm run dev
    ```
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 - **Authentication:** User profiles for NGOs and Donors.
 - **Push Notifications:** Alerts for nearby urgent food.
 - **Map View:** Visualizing food spots on a map.
