@@ -1,7 +1,6 @@
 # FoodShare+ – Smart Excess Food Donation & Redistribution Platform
 
-##  Problem Statement
-Large quantities of freshly prepared food from homes, restaurants, and events go to waste daily due to the absence of fast, local, and time-sensitive coordination with NGOs or people in need. Existing systems often lack urgency awareness, trust signals, and ease of use.
+
 
 **FoodShare+** addresses this by enabling real-time food sharing with clear urgency, feedback, and transparency.
 
@@ -16,7 +15,7 @@ Large quantities of freshly prepared food from homes, restaurants, and events go
 - **Live Impact Stats:** Track the number of meals shared.
 - **Mobile-First Design:** Fully responsive interface for on-the-go usage.
 
-## 📱 Posting Flow
+##  Posting Flow
 1. **Entry:** Click "Share Food" from the Home or Navbar.
 2. **Details:** Fill in Food Type, Quantity, Location, Time, and Urgency.
 3. **Safety:** Confirm food is safe for consumption .
